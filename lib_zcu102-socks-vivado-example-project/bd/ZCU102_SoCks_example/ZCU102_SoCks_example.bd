@@ -3,8 +3,8 @@
     "design_info": {
       "boundary_crc": "0x0",
       "device": "xczu9eg-ffvb1156-2-e",
-      "gen_directory": "../../../../ZCU102-SoCks-vivado-test-project.gen/sources_1/bd/ZCU102_SoCks_test",
-      "name": "ZCU102_SoCks_test",
+      "gen_directory": "../../../../ZCU102-SoCks-vivado-example-project.gen/sources_1/bd/ZCU102_SoCks_example",
+      "name": "ZCU102_SoCks_example",
       "rev_ctrl_bd_flag": "RevCtrlBdOff",
       "synth_flow_mode": "None",
       "tool_version": "2024.2",
@@ -17,8 +17,8 @@
       "zynq_ultra_ps_e_0": {
         "vlnv": "xilinx.com:ip:zynq_ultra_ps_e:3.5",
         "ip_revision": "5",
-        "xci_name": "ZCU102_SoCks_test_zynq_ultra_ps_e_0_0",
-        "xci_path": "ip/ZCU102_SoCks_test_zynq_ultra_ps_e_0_0/ZCU102_SoCks_test_zynq_ultra_ps_e_0_0.xci",
+        "xci_name": "ZCU102_SoCks_example_zynq_ultra_ps_e_0_0",
+        "xci_path": "ip/ZCU102_SoCks_example_zynq_ultra_ps_e_0_0/ZCU102_SoCks_example_zynq_ultra_ps_e_0_0.xci",
         "inst_hier_path": "zynq_ultra_ps_e_0",
         "parameters": {
           "PSU_BANK_0_IO_STANDARD": {

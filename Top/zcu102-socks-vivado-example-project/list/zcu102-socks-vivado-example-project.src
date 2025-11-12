@@ -1,0 +1,5 @@
+# Block design
+lib_zcu102-socks-vivado-example-project/bd/ZCU102_SoCks_example/ZCU102_SoCks_example.bd
+
+# Wrapper
+lib_zcu102-socks-vivado-example-project/source/ZCU102_SoCks_example_wrapper.vhd top=ZCU102_SoCks_example_wrapper
